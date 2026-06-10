@@ -1,0 +1,24 @@
+:root {
+    color-scheme: dark;
+
+    --color-background: rgba(15, 17, 23, 1);
+    --color-text: rgb(229, 226, 226);
+    --color-text-subtle: rgba(199, 196, 215, 1);
+
+    --color-highlight: rgba(93, 230, 255, 1);
+
+    --color-primary: rgba(192, 193, 255, 1);
+    --color-primary-hover: rgba(192, 193, 255, .8);
+    --color-btn: rgba(16, 0, 169, 1);
+
+    --color-border: rgba(70, 69, 84, 1);
+
+    --color-card: rgba(22, 27, 34, 1);
+    --color-card-highlight: #e5e2e2;
+
+    --color-input: rgba(30, 31, 38, 1);
+
+    --color-success: rgba(34, 197, 94, 0.5);
+    --color-danger: rgba(239, 68, 68, 0.5);
+    --color-warning: rgba(234, 179, 8, 0.5);
+}
